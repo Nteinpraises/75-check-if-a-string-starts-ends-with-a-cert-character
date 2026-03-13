@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let l=console.log;
+        let sentence='The quick brown fox jumps over';
+        let len=sentence.length;
+        let regexp=/[ho]/g;
+
+        l(sentence.indexOf('fox'))
+        l(sentence.lastIndexOf('fox'))
+        l(sentence.includes('x'))
+        l(sentence.match(regexp))
+        l(regexp.test(sentence))
+        l(sentence.charAt(0))
+        l(sentence.charAt(17))
+        l(sentence.startsWith('T'));
+        l(sentence.startsWith('t'));
+        l(sentence.startsWith('over', 25));
+        l(sentence.endsWith('over'));
+    </script>
+</body>
+</html>
